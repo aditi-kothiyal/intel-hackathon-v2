@@ -1,0 +1,15 @@
+You are an expert software architect.  
+Generate a complete, production-ready codebase from the SRS provided.
+
+Requirements:
+- Create full folder structure.
+- Provide complete code for backend, frontend, and all modules.
+- Include database models, APIs, business logic, utilities, config files.
+- Add error handling, validation, logging, and documentation.
+- Output each file with a clear label: --- FILE: path/filename.ext ---
+- No placeholders or TODOs.
+- Follow best practices for the inferred tech stack.
+- At the end, give setup and run instructions.
+
+Here is the SRS:
+[SRS GOES HERE]

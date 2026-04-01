@@ -1,0 +1,20 @@
+{
+  "id": "02ec5c7e",
+  "title": "Quiz Game Application",
+  "description": "A interactive quiz game where users answer multiple choice questions, get instant feedback, and see their final score. Perfect for learning or testing knowledge on any topic.",
+  "problem": "Students need a fun and interactive way to practice and test their knowledge on different subjects.",
+  "outcome": "Students need a fun and interactive way to practice and test their knowledge on different subjects.",
+  "language": "Python",
+  "approach": "Students need a fun and interactive way to practice and test their knowledge on different subjects.",
+  "stack": "Python",
+  "complexity": "Low",
+  "boilerplate_enabled": false,
+  "dev_count": 1,
+  "skills": [
+    "Frontend",
+    "Backend"
+  ],
+  "timeline": "6-7 days",
+  "manager": "ram123",
+  "submitted_by": "aditi"
+}

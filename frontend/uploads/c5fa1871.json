@@ -1,0 +1,20 @@
+{
+  "id": "c5fa1871",
+  "title": "Quiz Game Application",
+  "description": "A interactive quiz game where users answer multiple choice questions, get instant feedback, and see their final score. Perfect for learning or testing knowledge on any topic.",
+  "problem": "Students need a fun and interactive way to practice and test their knowledge on different subjects.",
+  "outcome": "A working quiz application where users can take quizzes and track their scores.",
+  "language": "Python",
+  "approach": "Build a command-line or web-based quiz game using simple Python with a list of Q&A data. Users select answers and get points based on correct responses.",
+  "stack": "Python, HTML/CSS (optional), JavaScript (optional)",
+  "complexity": "Low",
+  "boilerplate_enabled": true,
+  "dev_count": 1,
+  "skills": [
+    "Frontend",
+    "Backend"
+  ],
+  "timeline": "5-7 days",
+  "manager": "ram123",
+  "submitted_by": "aditi"
+}
